@@ -5,19 +5,19 @@ go 1.27
 require (
 	github.com/BurntSushi/toml v1.6.0
 	github.com/anthropics/anthropic-sdk-go v1.84.0
-	github.com/charmbracelet/bubbles v1.0.0
-	github.com/charmbracelet/bubbletea v1.3.10
-	github.com/charmbracelet/lipgloss v1.1.0
-	github.com/chromedp/cdproto v0.160.12
-	github.com/chromedp/chromedp v0.24.1
-	github.com/coreos/go-systemd/v22 v22.7.0
+	github.com/charmbracelet/bubbles v1.0.1
+	github.com/charmbracelet/bubbletea v1.3.11
+	github.com/charmbracelet/lipgloss v1.1.1
+	github.com/chromedp/cdproto v0.161.2
+	github.com/chromedp/chromedp v0.24.6
+	github.com/coreos/go-systemd/v22 v22.8.0
 	github.com/godbus/dbus/v5 v5.2.4
 	github.com/google/uuid v1.6.0
 	github.com/openai/openai-go v1.12.0
 	github.com/spf13/cobra v1.10.2
 	golang.org/x/sync v0.25.0
 	gopkg.in/yaml.v3 v3.0.1
-	modernc.org/sqlite v1.63.0
+	modernc.org/sqlite v1.64.0
 )
 
 require (
