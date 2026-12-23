@@ -8,7 +8,7 @@ require (
 	github.com/charmbracelet/bubbles v1.0.1
 	github.com/charmbracelet/bubbletea v1.3.11
 	github.com/charmbracelet/lipgloss v1.1.1
-	github.com/chromedp/cdproto v0.161.7
+	github.com/chromedp/cdproto v0.162.4
 	github.com/chromedp/chromedp v0.24.8
 	github.com/coreos/go-systemd/v22 v22.8.0
 	github.com/godbus/dbus/v5 v5.2.4
