@@ -20,4 +20,4 @@ pymdown-extensions==11.0.2
 # same regression: 2.18 is the last version before the strictness
 # change that interacted with old pymdownx; 2.19 is the version
 # the failing runner used. Either is fine with pymdownx 10.12+.
-pygments==2.21.0
+pygments==2.21.1
